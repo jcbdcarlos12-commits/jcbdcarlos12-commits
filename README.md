@@ -2,7 +2,7 @@
 
 Profissional com experiência prática em **Varejo, Trade Marketing e Liderança Operacional**, formado em  **Gestão Comercial**  e **Eletrotécnica**.
 
-Utilizo este espaço como portfólio técnico para hospedar projetos, planilhas automatizadas, dashboards e ferramentas criadas para resolver gargalos reais de operação e vendas.
+Utilizo este espaço como portfólio técnico para hospedar projetos de trabalhos realizados para empresas, planilhas automatizadas, dashboards e ferramentas criadas para resolver gargalos reais de operação e vendas.
 
 ---
 
