@@ -24,13 +24,12 @@ Utilizo este espaço como portfólio técnico para hospedar projetos, planilhas 
 ### 📌 Projetos em Destaque no Portfólio
 
 **📊 Gestão, Trade Marketing & Dados**
-* **[Otimização de Escala 5x2 (42h Semanais)](coloque-o-link-do-repositorio-aqui):** Modelagem avançada em Excel para dimensionamento de 20 operadoras de caixa e embaladores no varejo supermercadista, com painel dinâmico de cobertura por faixa de horário e prevenção de gargalos.
-* **[Dashboards de Trade Marketing](coloque-o-link-do-repositorio-aqui):** Painéis analíticos para monitoramento de execução no PDV, aderência de roteiro e controle de ruptura, transformando dados de campo em decisões rápidas.
+* **Otimização de Escala 5x2 (42h Semanais):** Modelagem avançada em Excel para dimensionamento de 20 operadoras de caixa e embaladores no varejo supermercadista, com painel dinâmico de cobertura por faixa de horário e prevenção de gargalos.
+* **Dashboards de Trade Marketing:** Painéis analíticos para monitoramento de execução no PDV, aderência de roteiro e controle de ruptura, transformando dados de campo em decisões rápidas.
 
 **⚡ Automação Industrial & Engenharia Elétrica**
-* **[Automação Industrial — Osmose Reversa Modular](coloque-o-link-do-repositorio-aqui):** Lógica de controle e arquitetura operacional para sistemas modulares de tratamento de água (1 ou 2 unidades), focada em confiabilidade e continuidade do processo.
-* **[Projeto Elétrico & Controle (IEC 61131-3)](coloque-o-link-do-repositorio-aqui):** Desenvolvimento de arquitetura em Texto Estruturado para estações industriais de Osmose Reversa (OR), priorizando padronização, escalabilidade e segurança operacional.
-
+* **Automação Industrial — Osmose Reversa Modular:** Lógica de controle e arquitetura operacional para sistemas modulares de tratamento de água (1 ou 2 unidades), focada em confiabilidade e continuidade do processo.
+* **Projeto Elétrico & Controle (IEC 61131-3):** Desenvolvimento de arquitetura em Texto Estruturado para estações industriais de Osmose Reversa (OR), priorizando padronização, escalabilidade e segurança operacional.
 ---
 
 ### 📫 Onde me encontrar
