@@ -1,6 +1,6 @@
 ### Olá, eu sou o Jefferson Carlos 👋
 
-Profissional com experiência prática em **Varejo, Trade Marketing e Liderança Operacional**, atualmente cursando **Gestão Comercial** (Estácio) e formando em **Eletrotécnica** (CEDTEC).
+Profissional com experiência prática em **Varejo, Trade Marketing e Liderança Operacional**, formado em  **Gestão Comercial**  e **Eletrotécnica**.
 
 Utilizo este espaço como portfólio técnico para hospedar projetos, planilhas automatizadas, dashboards e ferramentas criadas para resolver gargalos reais de operação e vendas.
 
