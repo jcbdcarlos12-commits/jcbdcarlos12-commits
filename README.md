@@ -24,8 +24,9 @@ Utilizo este espaço como portfólio técnico para hospedar projetos, planilhas 
 ### 📌 Projetos em Destaque no Portfólio
 - **Otimização de Escala 5x2 (42h Semanais):** Modelagem no Excel para dimensionamento de 20 operadoras de caixa e embaladores no varejo supermercadista, com painel de cobertura por faixa de horário.
 - **Dashboards de Trade Marketing:** Indicadores de execução no PDV, aderência de roteiro e controle de ruptura.
-- Automação Industrial — Sistema de Osmose Reversa Modular (1 ou 2 Unidades).
-- Projeto elétrico e arquitetura de controle em Texto Estruturado (IEC 61131-3) para estações industriais de tratamento de água por Osmose Reversa (OR), projetado com foco em padronização, escalabilidade e segurança operacional.
+- 
+- **AUTOMAÇÃO INDUSTRIAL**  — Sistema de Osmose Reversa Modular (1 ou 2 Unidades).
+- **PROJETO ELETRICO** e arquitetura de controle em Texto Estruturado (IEC 61131-3) para estações industriais de tratamento de água por Osmose Reversa (OR), projetado com foco em padronização, escalabilidade e segurança operacional.
 
 ---
 
