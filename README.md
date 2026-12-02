@@ -8,7 +8,7 @@ Utilizo este espaço como portfólio técnico para hospedar projetos de trabalho
 
 ### 🎯 Áreas de Atuação & Foco
 - **Trade Marketing & Varejo:** Execução no PDV, controle de ruptura, *share* de gôndola, roteirização e análise de *sell-out*.
-- **Gestão Operacional:** Dimensionamento de equipes, escalas de trabalho (5x2), controle de estoque e produtividade.
+- **Gestão Operacional:** Dimensionamento de equipes, escalas de trabalho, controle de estoque e produtividade.
 - **Análise de Dados & Automação:** Construção de templates inteligentes em Excel, dashboards em Power BI e utilitários web apoiados por IA.
 
 ---
